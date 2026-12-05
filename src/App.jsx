@@ -1,4 +1,4 @@
-import "bootstrap/dist/css/bootstrap.min.css";
+import "./assets/bootstrap/css/bootstrap.min.css";
 import Cabecalho from "./components/Cabecalho.jsx";
 import CartaoPerfil from "./components/CartaoPerfil.jsx";
 import Rodape from "./components/Rodape.jsx";
